@@ -10,12 +10,18 @@
                             <img 
                                 src="{{ site.data.profile.portrait_url | relative_url }}" 
                                 class="figure-img img-fluid" 
+                                alt="{{ site.data.profile.primary_name }}"
                                 data-toggle="tooltip" 
                                 data-placement="top" 
                                 title="{{ site.data.profile.portrait_caption }}">
                         </div>
                         <div class="mb-3 d-md-none text-center">
-                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="Portrait">
+                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="{{ site.data.profile.primary_name }}">
+                        </div>
+                        {% else %}
+                        {% assign name_parts = site.data.profile.primary_name | split: ' ' %}
+                        <div class="profile-monogram" aria-label="{{ site.data.profile.primary_name }}">
+                            {{ name_parts.first | slice: 0 }}{{ name_parts.last | slice: 0 }}
                         </div>
                         {% endif %}
                     </div>
@@ -26,6 +32,7 @@
                     </div>
                 </div>
 
+                {% if site.data.profile.positions %}
                 <div class="row small">
                     <div class="col text-center">
                         {% for position in site.data.profile.positions %}
@@ -33,10 +40,11 @@
                         {% endfor %}
                     </div>
                 </div>
+                {% endif %}
 
                 <div class="row small">
                     <div class="col text-center">
-                        <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
+                        <a class="email-text" href="mailto:{{ site.data.profile.email }}">
                             {{ site.data.profile.email | replace: "@", "(at)" }}
                         </a>
                     </div>

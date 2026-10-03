@@ -1,0 +1,8 @@
+<section class="my-3 bg-white shadow-sm rounded-xl overflow-hidden" aria-labelledby="research-heading">
+    <h6 id="research-heading" class="border-bottom p-3 mb-0"><i class="fas fa-flask mr-1"></i> Research Interests</h6>
+    <ul class="research-interests px-4 py-3 mb-0">
+        {% for interest in site.data.profile.research_interests %}
+        <li>{{ interest }}</li>
+        {% endfor %}
+    </ul>
+</section>

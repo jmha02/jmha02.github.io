@@ -2,7 +2,8 @@ primary_name: "Jeongmin Ha"
 navbar_name: "Jeongmin Ha"
 
 positions:
-- name: M.S./Ph.D. Student · Seoul National University
+- name: Integrated M.S./Ph.D. Student
+- name: Seoul National University
 
 email: "jmha02@snu.ac.kr"
 github: jmha02
@@ -23,11 +24,11 @@ short_bio: >-
 
 education:
 - name: Seoul National University
-  mark: SNU
+  logo: /assets/images/badges/snu.png
   position: Integrated M.S./Ph.D., Graduate School of Data Science
   date: Sep. 2025 – present
 - name: POSTECH
-  mark: POSTECH
+  logo: /assets/images/badges/postech.png
   position: B.S. in Electrical Engineering
   date: Mar. 2021 – Feb. 2025
 

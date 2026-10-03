@@ -17,3 +17,4 @@ bundle exec jekyll serve
 ```
 
 The biography and academic details were adapted from [my GitHub profile](https://github.com/jmha02).
+The school emblems come from the official [SNU UI guide](https://identity.snu.ac.kr/ui/1) and [POSTECH emblem page](https://www.postech.ac.kr/eng/about/emblem.do).
